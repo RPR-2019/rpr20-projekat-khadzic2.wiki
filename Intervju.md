@@ -21,3 +21,4 @@ Odgovori:
 8. Potrebno je da aplikacija kreira izvještaj o zdravstvenoj historiji pacijenta. Ovo podrazumijeva sve stavke koje pacijent ima u svom profilu. Također, pored ovoga je potrebno da se mogu isprintati statistički podaci o broju pruženih usluga tog mjeseca ili intervala koji se može zadati. 
 9. Mislim da je dovoljno. 
 
+Tarik Sijerčić
